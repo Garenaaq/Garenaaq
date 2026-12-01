@@ -1,170 +1,70 @@
-<!--
-**Garenaaq/Garenaaq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hey, I'm Gleb!
 
-Here are some ideas to get you started:
+\<h3 align="left">Fullstack Web Developer\</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+\<p align="left">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=58A6FF&width=600&lines=Building+modern+web+applications;From+frontend+to+fullstack;Turning+ideas+into+working+products;Always+learning+and+evolving](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=20\&duration=3000\&pause=1000\&color=58A6FF\&width=600\&lines=Building+modern+web+applications;From+frontend+to+fullstack;Turning+ideas+into+working+products;Always+learning+and+evolving)" alt="Typing SVG" /> \</p>
 
+\<p align="left">   \<a href="[https://github.com/Garenaaq](https://github.com/Garenaaq)">     \<img src="[https://komarev.com/ghpvc/?username=Garenaaq&style=flat-square&color=blueviolet](https://komarev.com/ghpvc/?username=Garenaaq\&style=flat-square\&color=blueviolet)" alt="Profile views" />   \</a> \</p>
 
+---
 
+### 🚀 About Me
 
-<h1 align="left">👋 Hello! I'm Gleb</h1>
+- 💻 Web developer focused on building modern and scalable applications.
+- ⚡ 3 years of experience in frontend development.
+- 🔧 Working across frontend and backend development.
+- 🧩 Interested in application architecture, performance and clean code.
+- 🤖 Exploring AI-assisted development and Spec-Driven Development.
+- 🌱 Constantly learning new technologies and improving my skills.
 
-<h3 align="left">💻 Frontend Web Developer</h3>
+---
 
-<h2 align="left" id="debabin-stack">Tech stack</h2>
+### 🛠️ Technologies & Tools
 
->  General
- 
-<table width='100%'>
-  <tr>
-    <td align="center" width="96">
-      <a href="https://learn.javascript.ru/">
-         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" />
-      </a>
-      <br>JavaScript
-    </td>
-    <td align="center" width="96">
-      <a href="https://www.typescriptlang.org/">
-         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript" />
-      </a>
-      <br>TypeScript
-    </td>
-     <td align="center" width="96">
-      <a href="https://react.dev/">
-         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="48" height="48" alt="React" />
-      </a>
-      <br>React JS
-    </td>
-          <td align="center" width="96"> 
-      <a href="https://nextjs.org/" >
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="48" height="48" alt="Next JS" />
-      </a>
-      <br>Next JS
-    </td>
-  </tr> 
-</table>
+**Frontend Development**
 
->  Frontend
- 
-<table width='100%'>
-  <tr>
-    <td align="center" width="96">
-      <a href="https://react.dev/">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="48" height="48" alt="React" />
-      </a>
-      <br>React JS
-    </td>
-    <td align="center" width="96">
-      <a href="https://react.dev/">
-         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="48" height="48" alt="Vue" />
-      </a>
-      <br>Vue JS
-    </td>
-          <td align="center" width="96"> 
-      <a href="https://nextjs.org/" >
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="48" height="48" alt="Next JS" />
-      </a>
-      <br>Next JS
-    </td>
-      <td align="center" width="96"> 
-      <a href="https://redux.js.org/" >
-        <img src="https://cdn.worldvectorlogo.com/logos/redux.svg" width="48" height="48" alt="Redux" />
-      </a>
-      <br>Redux<br>
-       <a href="https://zustand-demo.pmnd.rs">
-         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zustand/zustand-original.svg" width="48" height="48" alt="Redux" />
-      </a>
-      <br>Zustand
-    </td>
-         <td align="center" width="96"> 
-      <a href="https://tanstack.com/query/latest/docs/framework/react/overview" >
-        <img src="https://tanstack.com/images/logos/logo-color-600.png" width="48" height="48" alt="React Query" />
-      </a>
-      <br>React Query / RTK Query
-    </td>
-       <td align="center" width="96">
-      <a href="https://sass-lang.com/">
-         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" width="48" height="48" alt="Sass" />
-      </a>
-      <br>Sass / SCSS
-    </td>
-  </tr> 
-</table>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,redux,sass,vite](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,redux,sass,vite)" />
+\</p>
 
->  Backend
- 
-<table width='100%'>
-  <tr>
-    <td align="center" width="96"> 
-      <a href="https://nodejs.org/en" >
-         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" width="48" height="48" alt="Node JS" />
-      </a>
-      <br>Node JS
-    </td>
-    <td align="center" width="96">
-      <a href="https://www.mongodb.com/" >
-        <img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original.svg" width="48" height="48" alt="Mongo DB" />
-      </a>
-      <br>MongoDB
-    </td>
-   <td align="center" width="96">
-    <a href="https://firebase.google.com/">
-     <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="48" height="48" alt="Firebase" />
-    </a>
-    <br>Firebase
-   </td>
-  </tr> 
-</table>
+**Backend Development**
 
-> Testing
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,nestjs,express](https://skillicons.dev/icons?i=nodejs,nestjs,express)" />
+\</p>
 
-<table width='100%'>
-  <tr>
-    <td align="center" width="96">
-      <a href="https://vitest.dev/">
-        <img src="https://vitest.dev/logo.svg" width="48" height="48" alt="Vitest" />
-      </a>
-      <br>Vitest
-    </td>
-    <td align="center" width="96">
-      <a href="https://testing-library.com/">
-        <img src="https://testing-library.com/img/octopus-128x128.png" width="48" height="48" alt="Testing Library" />
-      </a>
-      <br>Testing Library
-    </td>
-  </tr>
-</table>
+**Databases & Storage**
 
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=postgres,mongodb,redis,firebase](https://skillicons.dev/icons?i=postgres,mongodb,redis,firebase)" /> \</p>
 
-> Other
+**DevOps & Development Tools**
 
-<table  width='100%'>
-     <td align="center" width="96">
-      <a href="https://git-scm.com/" >
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="48" height="48" alt="Git" />
-      </a>
-      <br>Git
-    </td>
-    <td align="center" width="96"> 
-      <a href="https://yarnpkg.com/" >
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/yarn/yarn-original.svg" width="48" height="48" alt="yarn" />
-      </a>
-      <br>Yarn
-    </td>
-    <td align="center" width="96"> 
-      <a href="https://www.npmjs.com/" >
-         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original.svg" width="48" height="48" alt="npm" />
-      </a>
-      <br>Npm
-    </td>
-</table>
- 
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=docker,git,github,postman,npm,yarn](https://skillicons.dev/icons?i=docker,git,github,postman,npm,yarn)" /> \</p>
+
+**Testing**
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=vitest,jest](https://skillicons.dev/icons?i=vitest,jest)" />
+\</p>
+
+---
+
+### 📊 GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Garenaaq&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Garenaaq\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Garenaaq&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Garenaaq\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Garenaaq&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Garenaaq\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+### 🐍 Contribution Snake
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/Garenaaq/Garenaaq/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Garenaaq/Garenaaq/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" />
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>Code. Learn. Build. Repeat.\</i>
+\</p>
