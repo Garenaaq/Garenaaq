@@ -11,10 +11,11 @@
 
 ### 🚀 About Me
 
-- 💻 Web developer focused on modern web applications.
-- ⚡ 3 years of experience in frontend development.
-- 🔧 Working with both frontend and backend technologies.
+- 💻 Fullstack Developer with 3 years of experience.
+- ⚛️ Building modern web applications across frontend and backend.
 - 🧩 Interested in application architecture, performance and clean code.
+- 🗄️ Working with relational databases and REST APIs.
+- 🐳 Using Docker for containerization and development environments.
 - 🤖 Exploring AI-assisted development and Spec-Driven Development.
 - 🌱 Always learning and building something new.
 
@@ -57,24 +58,13 @@
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Garenaaq&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Garenaaq&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Garenaaq&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Garenaaq&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Garenaaq&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Garenaaq&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-### 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Garenaaq/Garenaaq/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-</p>
-
----
-
-<p align="center">
-  <i>Code. Learn. Build. Repeat.</i>
-</p>
